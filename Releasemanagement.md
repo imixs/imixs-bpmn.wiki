@@ -27,8 +27,10 @@ maven command:
 Finally remove the maven release prepare and backup pom files and push the udpated pom.xml to GitHub
 
 
-##Deploy Artifacts on GitHub
-The GitHub repo 'imixs-mvn-repo' provides a maven repository holding the releases for the marty project. 
-To deploy martry into the GitHub repo just call:
+##Updatesite
+To generate the artifacts for the eclipse update site call:
 
-    mvn clean deploy 
+    mvn clean install
+
+During the Maven build process the artifacts for the Eclipse Update site are generated automatically. The artifacts are located in the target folder /repository/ in the maven module org.imixs.exlipse.bpmn2.updatesite.
+
