@@ -15,9 +15,10 @@ To create a new release follow these steps:
 
 1. Switch into the master branch
 2. Verify that your current development sources are up to date
-3. Remove existing snapshot dependencies. 
-4. Run tests on the master branch. Run all the tests. If one or more fail, fix them first.
-5. Release the current snaptshot release (see below)
+3. Run tests on the master branch. Run all the tests. If one or more fail, fix them first.
+4. Update the feature version number in the feature.xml to the next release number
+5. Update the Bundle-Version in the MANIFEST.MF of the plugin module to the next releasenumber
+6. Release the current snaptshot release (see below)
 
 maven command: 
 
