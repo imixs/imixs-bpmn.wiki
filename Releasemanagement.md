@@ -10,7 +10,7 @@ The current development release is located in the master branch. If a version is
 A new release may not contain any snapshot dependencies from imixs-workflow components!
 Patches of an already release version are managed in a release branch with the major and minor version number. 
 
-#Create a release manually
+##Create a new release
 To create a new release follow these steps:
 
 1. Switch into the master branch
