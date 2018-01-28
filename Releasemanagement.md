@@ -2,7 +2,7 @@ All releases of components and applications from this project are build with the
 
 During development we work with snapshot staging concept from maven like in the Imixs Workflow main project. A new release is created manually because several settings need to be changed for a new release, so the maven release command can not be used here.
 
-##Create a new release
+## Create a new release
 To create a new release follow these steps:
 
 1. Switch into the master branch
@@ -14,7 +14,7 @@ To create a new release follow these steps:
 7. Update the pom version number for the parent pom and all module poms. 
 
 
-##Updatesite
+## Updatesite
 To generate the artifacts for the eclipse update site call:
 
     mvn clean install
