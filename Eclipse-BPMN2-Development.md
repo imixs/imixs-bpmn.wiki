@@ -226,7 +226,29 @@ The Goal is to test if a new Version of a Plugin works within a Simultaneous Rel
 
     git clone git.eclipse.org:29418/simrel/org.eclipse.simrel.build
 
-In Detail description this means:
+The file 'soa-bpmn2-modeler.aggrcon' holds the Eclipse BPMN2 build configuration. Make sure that you update the version numbers and the repository url. The looks like this:
+
+And finally you should commit your changes via Gerrit.
+
+    <?xml version="1.0" encoding="ASCII"?>
+    <aggregator:Contribution xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:aggregator="http://www.eclipse.org/cbi/p2repo/2011/aggregator/1.1.0" label="SOA-BPMN2 Modeler">
+      <repositories location="https://download.eclipse.org/bpmn2-modeler/updates/2020-06/1.5.2">
+        <features name="org.eclipse.bpmn2.modeler.feature.group" versionRange="1.5.2">
+          <categories href="simrel.aggr#//@customCategories[identifier='SOA%20Development']"/>
+        </features>
+        <features name="org.eclipse.bpmn2.modeler.runtime.jboss.feature.group" versionRange="1.5.2">
+          <categories href="simrel.aggr#//@customCategories[identifier='SOA%20Development']"/>
+        </features>
+        <features name="org.eclipse.bpmn2.modeler.examples.feature.group" versionRange="1.5.2">
+          <categories href="simrel.aggr#//@customCategories[identifier='SOA%20Development']"/>
+        </features>
+      </repositories>
+      <contacts href="simrel.aggr#//@contacts[email='pleacu@redhat.com']"/>
+    </aggregator:Contribution>
+
+## How to commit your simrel changes
+
+The simrel process has the following steps:
 
 1. Build a new nightly release
 2. Checkout the simrel Build Project form :git.eclipse.org:29418/simrel/org.eclipse.simrel.build
@@ -237,22 +259,12 @@ In Detail description this means:
 7. Select from the context menu  "Aggregator Editor > Build Aggregation" - this will build a new IDE
 8. Select from the context menu  "Aggregator Editor > Validate Aggregation" after you build the aggregation.  9. Commit your changes in the soa-bpmn2-modeler.aggrcon to the org.eclipse.simrel.build project
 
-For step 5 I was unable to get to work with the latest Eclipse.  I used eclipse photon and version 4.8 of Aggregation Editor.  That worked for me.
+**Note:** For step 5 I was unable to get to work with the latest Eclipse.  I used eclipse photon and version 4.8 of Aggregation Editor.  That should work.
 
-This is an example of the validation process:
 
-    Starting generation of verification feature for validationSet: runtime
-    Done. Took 0 seconds
-    Starting planner verification for validationSet: runtime
-    Verifying config linux,gtk,ppc64le...
-    Verifying config linux,gtk,x86_64...
-    Verifying config macosx,cocoa,x86_64...
-    Verifying config win32,win32,x86_64...
-    Verification successful
+## Detail Description of the simrel aggregation Processs
 
-## Detail Description
-
-You shoud install a new empty eclipse ide for the test. It is recommended to use a Photon. Newer IDEs did not work currently with the Aggregator Editor Plugin. 
+You should install a new empty eclipse ide for the test. It is recommended to use a Photon. Newer IDEs did not work currently with the Aggregator Editor Plugin. 
 
 You can find special releases and pre releases for eclipse here:
 
@@ -304,23 +316,23 @@ If the build and validation was successful you will see the following log messag
 
 ## Commit your simrel changes
 
-Now you can commit your simrel changes via Gerrit. 
+Now if everything went fine, you can commit your simrel changes via Gerrit. 
 
 First, read the section about [Contributing to the Simrel Aggregation Build](
 https://wiki.eclipse.org/Simrel/Contributing_to_Simrel_Aggregation_Build#Updating_contributions)
 
-Than you can commit your changes via gerrit. A commitmessage should look like this:
+Than you can commit your changes via gerrit. A commit message should look like this:
 
     Micro-version Update BPMN2 Modeler tooling (1.5.2) for 2020-06.
     
     Change-Id: I000000000000000000000000000000000000
     Signed-off-by: Ralph Soika <ralph.soika@imixs.com>
 
-The commit will give a gerrit ulr where you can observe the verification process.
+The commit will give you a gerrit ulr where you can observe the verification process.
 To see all open Eclipse SIMREL Gerrit change requests (PRs) open:
 https://git.eclipse.org/r/#/q/status:open+project:simrel/org.eclipse.simrel.build+branch:master
 
-You commit should be verified +1 by a CI Jenkins job automatically. 
+Your commit should be verified +1 by a CI Jenkins job automatically. 
 
 The last step is to +2 but which should be done by a simrel committer.
 
