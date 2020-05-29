@@ -232,3 +232,22 @@ This is an example of the validation process:
     Verifying config win32,win32,x86_64...
     Verification successful
 
+## Detail Description
+
+You shoud install a new empty eclipse ide for the test. It is recommended to use a Photon. Newer IDEs did not work currently with the Aggregator Editor Plugin. 
+
+You can find special releases and pre releases for eclipse here:
+
+https://download.eclipse.org/eclipse/downloads/index.html
+
+### Install the Aggregator Editor Plguin.
+
+Next you need to intstall the Aggregator Editor plugin. Updatesite:
+
+http://download.eclipse.org/cbi/updates/aggregator/ide/4.13
+
+Now you can open directyl (not in a project) the file 'simrel.aggr' out of your local git repo 
+
+From the context menu you can run the verify and build
+
+
