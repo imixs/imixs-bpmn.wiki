@@ -193,14 +193,42 @@ In addition the graphiti repo need to updated
 The profilename must match the official platform name form Eclipse. 
 you can find infos here
 
-https://download.eclipse.org/releases/2019-06/
-https://download.eclipse.org/tools/orbit/S-builds/
-https://download.eclipse.org/graphiti/updates/milestones/
+ * https://download.eclipse.org/releases/2019-06/
+ * https://download.eclipse.org/tools/orbit/S-builds/
+ * https://download.eclipse.org/graphiti/updates/milestones/
 
 
 
 
 
-# The Official Build Process
+# The Simultaneous Release
 
-The official build process  build 
+The official build process  is called Simultaneous Release. 
+The Goal is to test if a new Version of a Plugin works within a Simultaneous Release. For that you can checkout the simrel build project, update your product file and test if an aggregated Build is successful or not. Than you can commit your Changes in the simrel-build project.
+
+    git clone git.eclipse.org:29418/simrel/org.eclipse.simrel.build
+
+In Detail description this means:
+
+1. Build a new nightly release
+2. Checkout the simrel Build Project form :git.eclipse.org:29418/simrel/org.eclipse.simrel.build
+3. Update your project aggregation file (soa-bpmn2-modeler.aggrcon) with the latest Version Numbers and the new Repository URL from your nightly build.
+4. Install and start a new blank Eclipse IDE
+5. Install the 'Aggregation Editor' Plugin from this Update site: http://download.eclipse.org/cbi/updates/aggregator/ide/4.13
+6. Open the simrel.aggr file from the build directory
+7. Select from the context menu  "Aggregator Editor > Build Aggregation" - this will build a new IDE
+8. Select from the context menu  "Aggregator Editor > Validate Aggregation" after you build the aggregation.  9. Commit your changes in the soa-bpmn2-modeler.aggrcon to the org.eclipse.simrel.build project
+
+For step 5 I was unable to get to work with the latest Eclipse.  I used eclipse photon and version 4.8 of Aggregation Editor.  That worked for me.
+
+This is an example of the validation process:
+
+    Starting generation of verification feature for validationSet: runtime
+    Done. Took 0 seconds
+    Starting planner verification for validationSet: runtime
+    Verifying config linux,gtk,ppc64le...
+    Verifying config linux,gtk,x86_64...
+    Verifying config macosx,cocoa,x86_64...
+    Verifying config win32,win32,x86_64...
+    Verification successful
+
