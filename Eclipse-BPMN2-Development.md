@@ -106,7 +106,7 @@ https://ci.eclipse.org/bpmn2/job/bpmn2-modeler.nightly/
 The Jenkins Server uses a special userID to write the build results named 'bpmn2'. This user needs sufficient write access.
 
  
-## Publish a Nighly Build
+## Publish a Nigthly Build
 
 When the nightly build job completes go ahead and run the publish job via jenkins:
 
@@ -122,3 +122,85 @@ In case of any problem you can open an issue in Bugzilla group 'Community' under
 
 Example: https://bugs.eclipse.org/bugs/show_bug.cgi?id=563584
 
+
+
+# How to update the pom version
+
+Bumping the version number of bpmn2 modeler you can use a script. 
+
+1. First create an issiue in bugzilla
+2. Next you can use the script changeVersion.sh
+
+Specify the old and the new version like this:
+
+    changeVersion.sh <oldVersionString> <newVersionString>"
+
+Example:
+
+    $ cd git/org.eclipse.bpmn2-modeler
+    $ ./scripts/changeVersion.sh 1.5.1-SNAPSHOT 1.5.2-SNAPSHOT
+
+Finally commit your changes
+
+
+# Adding a new Platform Release
+
+To add a new platform release the parent/pom.xml file must be extended with a new profile entry like this
+
+           <profile>
+			<id>platform-2019-06</id>
+			<activation>
+				<property>
+					<name>platform-version-name</name>
+					<value>2019-06</value>
+				</property>
+			</activation>
+			<properties>
+				<eclipse-site>http://download.eclipse.org/releases/2019-06</eclipse-site>
+				<platform-version>[4.8,5.2)</platform-version>
+				<platform-version-name>2019-06</platform-version-name>
+				<eclipse.orbit.url>https://download.eclipse.org/tools/orbit/S-builds/S20200128200239/repository</eclipse.orbit.url>
+			</properties>
+			<build>
+				<plugins>
+					<plugin>
+					    <groupId>org.eclipse.tycho</groupId>
+					    <artifactId>tycho-surefire-plugin</artifactId>
+					    <version>${tycho-version}</version>
+						<configuration>
+							<useUIThread>false</useUIThread>
+						</configuration>
+					</plugin>
+				</plugins>
+			</build>
+		</profile>
+
+
+In addition the graphiti repo need to updated 
+
+                 <repository>
+			<id>eclipse-graphiti</id>
+			<url>http://download.eclipse.org/graphiti/updates/milestones/S-0.17.0M3-202005151449/</url>
+			<layout>p2</layout>
+			<snapshots>
+				<enabled>true</enabled>
+			</snapshots>
+			<releases>
+				<enabled>true</enabled>
+			</releases>
+		</repository>
+
+The profilename must match the official platform name form Eclipse. 
+you can find infos here
+
+https://download.eclipse.org/releases/2019-06/
+https://download.eclipse.org/tools/orbit/S-builds/
+https://download.eclipse.org/graphiti/updates/milestones/
+
+
+
+
+
+# The Official Build Process
+
+The official build process  build 
