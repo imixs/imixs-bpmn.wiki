@@ -302,3 +302,33 @@ If the build and validation was successful you will see the following log messag
     Done. Took 0 seconds
 
 
+## Commit your simrel changes
+
+Now you can commit your simrel changes via Gerrit. 
+
+First, read the section about [Contributing to the Simrel Aggregation Build](
+https://wiki.eclipse.org/Simrel/Contributing_to_Simrel_Aggregation_Build#Updating_contributions)
+
+Than you can commit your changes via gerrit. A commitmessage should look like this:
+
+    Micro-version Update BPMN2 Modeler tooling (1.5.2) for 2020-06.
+    
+    Change-Id: I000000000000000000000000000000000000
+    Signed-off-by: Ralph Soika <ralph.soika@imixs.com>
+
+The commit will give a gerrit ulr where you can observe the verification process.
+To see all open Eclipse SIMREL Gerrit change requests (PRs) open:
+https://git.eclipse.org/r/#/q/status:open+project:simrel/org.eclipse.simrel.build+branch:master
+
+You commit should be verified +1 by a CI Jenkins job automatically. 
+
+The last step is to +2 but which should be done by a simrel committer.
+
+## Verify the new Dropin Build
+
+If everything works, a nightly build process will be issued build a new Eclipse ID. You can download the new build from here: https://download.eclipse.org/eclipse/downloads/index.html
+
+You should test if the Eclipse ID with your BPMN2 Plugin is fine.
+
+
+
