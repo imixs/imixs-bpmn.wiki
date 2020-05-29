@@ -95,5 +95,30 @@ For local testing you can build with using the corresponding profile:
 
     $ mvn clean install -Pplatform-2019-06 -Dcbi.jarsigner.skip=true
 
+
+# Nightly Builds
+
+Each commit made via gerrit triggers a nighly build job in Jenkins.
+You can monitor these builds processes here:
+
+https://ci.eclipse.org/bpmn2/job/bpmn2-modeler.nightly/
+
+The Jenkins Server uses a special userID to write the build results named 'bpmn2'. This user needs sufficient write access.
+
  
+## Publish a Nighly Build
+
+When the nightly build job completes go ahead and run the publish job via jenkins:
+
+https://ci.eclipse.org/bpmn2/job/bpmn2-modeler-publish/
+
+Also this job should have the correct params. The results form a nightliy build can be verified here:
+
+https://download.eclipse.org/bpmn2-modeler/updates/
  
+## Jenkins Support
+
+In case of any problem you can open an issue in Bugzilla group 'Community' under the component 'CI-Jenkins'
+
+Example: https://bugs.eclipse.org/bugs/show_bug.cgi?id=563584
+
