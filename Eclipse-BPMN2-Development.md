@@ -64,6 +64,9 @@ Now you can commit your changes via Gerirt. For this it is important to create a
     Change-Id: I000000000000000000000000000000000000000000
     Signed-off-by: Ralph Soika <ralph.soika@imixs.com>
 
+
+[[/images/BPMN2Modeler_DeveloperTutorials_HowToStartContributing-05.png|editor]]
+
 ### 3.) Verifiy Changes via Gerrit
 
 Changes are not directyl visibile. First the commit is pushed into Gerrit. This is a kind of 'Team-Review-Platform'. After a new commit you will see a gerrit link. Copy this link and open it in your web browser. You can now do a Code-Review and submit the change. This process is simmilar to a Pull-Request auf Github.
@@ -74,9 +77,12 @@ https://git.eclipse.org/r/#/q/status:open+project:bpmn2-modeler/org.eclipse.bpmn
 
 For the submit in Gerrit you need to perform 3 steps (you have to be loged in!):
 
- * review your code
- * verify your code 
- * submit your code
+First post your code review comment: 
+[[/images/BPMN2Modeler_DeveloperTutorials_HowToStartContributing_gerrit_001.png|editor]]
+Next verify the commit: 
+[[/images/BPMN2Modeler_DeveloperTutorials_HowToStartContributing_gerrit_002.png|editor]]
+Finally submit the commit so it will be merged into the master branch
+[[/images/BPMN2Modeler_DeveloperTutorials_HowToStartContributing_gerrit_003.png|editor]]
 
 After the submit in gerrit you can pull again your changes locally from gerrit. This is an important step before you continue local bug fixing!
 
