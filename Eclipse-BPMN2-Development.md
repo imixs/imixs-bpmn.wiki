@@ -1,20 +1,14 @@
-In this section you find information how to commit to the [Eclipse BPMN2](https://www.eclipse.org/bpmn2-modeler/) project and how the build and release process is organized. For general information about the concepts of the Eclipse BPMN2 plugin extension mechanism see the [BPMN2-Modeler/DeveloperTutorials](https://wiki.eclipse.org/BPMN2-Modeler/DeveloperTutorials).
+In this section you find information how to commit to the [Eclipse BPMN2](https://www.eclipse.org/bpmn2-modeler/) project and how the build and release process is organized. For general information about the concepts of the Eclipse BPMN2 plugin extension mechanism see the [BPMN2-Modeler/DeveloperTutorials](https://wiki.eclipse.org/BPMN2-Modeler/DeveloperTutorials). The [Eclipse Foundation Handbook](https://www.eclipse.org/projects/handbook/) is also a useful source for information.
 
 # Source Code
 
 The source code of the Eclipse BPMN2 plugin is organized in several projects:
 
-## Eclipse BPEL Designer
-
-https://projects.eclipse.org/projects/soa.bpel
-
-    git clone git://git.eclipse.org/gitroot/bpel/org.eclipse.bpel.git
-
-This is currently released in version 1.1.2.Final-v20180621-1835. In your master branch we have 1.1.3 (which some minor changes from your side). So we should release this version
 
 ## Eclipse Business Process Model and Notation (BPMN2)
 
-https://projects.eclipse.org/projects/modeling.mdt.bpmn2
+The project [Eclipse Business Process Model and Notation](https://projects.eclipse.org/projects/modeling.mdt.bpmn2)
+provides the metamodel implementation based on the forthcoming Business Process Model and Notation (BPMN) 2.0 OMG specification.
 
     git clone git://git.eclipse.org/gitroot/bpmn2/org.eclipse.bpmn2.git
 
@@ -22,7 +16,7 @@ This project is release in version 1.5.0.Final-v20180515-1526
 
 ## Eclipse BPMN2 Modeler Project
 
-https://projects.eclipse.org/projects/soa.bpmn2-modeler
+The [Eclipse BPMN 2.0 Modeler](https://projects.eclipse.org/projects/soa.bpmn2-modeler) project provides the graphical modeling tool which allows creation and editing of BPMN ( Business Process Modeling Notation ) diagrams. 
 
     git clone git://git.eclipse.org/gitroot/bpmn2-modeler/org.eclipse.bpmn2-modeler.git
 
@@ -41,6 +35,16 @@ Further information about the website management can be found [here](https://www
 
 Changes can be committed directly into the master branch via gerrit. You need to review,verify and submit your changes in gerrit after a commit. See also the commit section below.
 
+
+## Eclipse BPEL Designer
+
+The Eclipse BPEL Designer is not realy related to BPMN but still part of the project set. 
+
+The [Eclipse BPEL Designer](https://projects.eclipse.org/projects/soa.bpel) project adds support for the WS-BPEL 2.0 processes. WS-BPEL (Web Services Business Process Execution Language), or BPEL, is a vendor-neutral specification being developed by OASIS to specify business processes as a set of interactions between web services.
+
+    git clone git://git.eclipse.org/gitroot/bpel/org.eclipse.bpel.git
+
+This is currently released in version 1.1.2.Final-v20180621-1835. In your master branch we have 1.1.3 (which some minor changes from your side). So we should release this version
 
 
 # How to Commit
@@ -67,9 +71,11 @@ Now you can commit your changes via Gerirt. For this it is important to create a
 
 [[/images/BPMN2Modeler_DeveloperTutorials_HowToStartContributing-05.png|editor]]
 
+Commit and push your changes to Gerrit.
+
 ### 3.) Verifiy Changes via Gerrit
 
-Changes are not directyl visibile. First the commit is pushed into Gerrit. This is a kind of 'Team-Review-Platform'. After a new commit you will see a gerrit link. Copy this link and open it in your web browser. You can now do a Code-Review and submit the change. This process is simmilar to a Pull-Request auf Github.
+Changes are not directly visible. First the commit is pushed into Gerrit. This is a kind of 'Team-Review-Platform'. After a new commit you will see a gerrit link. Copy this link and open it in your web browser. You can now do a Code-Review and submit the change. This process is simmilar to a Pull-Request auf Github.
 
 With the following Gerrit URL you can verify open commits:
 
@@ -78,12 +84,18 @@ https://git.eclipse.org/r/#/q/status:open+project:bpmn2-modeler/org.eclipse.bpmn
 For the submit in Gerrit you need to perform 3 steps (you have to be loged in!):
 
 First post your code review comment: 
+
 [[/images/BPMN2Modeler_DeveloperTutorials_HowToStartContributing_gerrit_001.png|editor]]
+
 Next verify the commit: 
+
 [[/images/BPMN2Modeler_DeveloperTutorials_HowToStartContributing_gerrit_002.png|editor]]
+
 Finally submit the commit so it will be merged into the master branch
+
 [[/images/BPMN2Modeler_DeveloperTutorials_HowToStartContributing_gerrit_003.png|editor]]
 
+#### Pull your Changes 
 After the submit in gerrit you can pull again your changes locally from gerrit. This is an important step before you continue local bug fixing!
 
 You will also find a description about this procedure in the [BPMN2 Developer Wiki](https://wiki.eclipse.org/BPMN2-Modeler/DeveloperTutorials/HowToStartContributing)
