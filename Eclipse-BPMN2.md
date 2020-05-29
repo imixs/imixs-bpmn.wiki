@@ -1,0 +1,1 @@
+In this section you find information how to commit to the [Eclipse BPMN2](https://www.eclipse.org/bpmn2-modeler/) project and how the build and release process is organized. For general information about the concepts of the Eclipse BPMN2 plugin extension mechanism see the [BPMN2-Modeler/DeveloperTutorials](https://wiki.eclipse.org/BPMN2-Modeler/DeveloperTutorials).
