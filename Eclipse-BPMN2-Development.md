@@ -250,4 +250,4 @@ Now you can open directyl (not in a project) the file 'simrel.aggr' out of your 
 
 From the context menu you can run the verify and build
 
-
+[[/images/simrel-001.png|aggregation editor]]
