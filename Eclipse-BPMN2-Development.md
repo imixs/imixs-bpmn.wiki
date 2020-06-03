@@ -246,6 +246,10 @@ And finally you should commit your changes via Gerrit.
       <contacts href="simrel.aggr#//@contacts[email='pleacu@redhat.com']"/>
     </aggregator:Contribution>
 
+## Milestone Releases
+
+To avoid build conflicts it makes sens to produce milestone releases  (M1, M2, M3, RC1...) first and only if all is fine to GA update a last '-final' release. You need to tweek then  soa-bpmn2-modeler.aggrcon file for every milestone.
+
 ## How to commit your simrel changes
 
 The simrel process has the following steps:
