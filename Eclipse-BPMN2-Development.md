@@ -10,7 +10,7 @@ The source code of the Eclipse BPMN2 plugin is organized in several projects:
 The project [Eclipse Business Process Model and Notation](https://projects.eclipse.org/projects/modeling.mdt.bpmn2)
 provides the metamodel implementation based on the forthcoming Business Process Model and Notation (BPMN) 2.0 OMG specification.
 
-    git clone git://git.eclipse.org/gitroot/bpmn2/org.eclipse.bpmn2.git
+    git clone ssh://rsoika@git.eclipse.org:29418/bpmn2/org.eclipse.bpmn2.git
 
 This project is release in version 1.5.0.Final-v20180515-1526
 
@@ -18,7 +18,7 @@ This project is release in version 1.5.0.Final-v20180515-1526
 
 The [Eclipse BPMN 2.0 Modeler](https://projects.eclipse.org/projects/soa.bpmn2-modeler) project provides the graphical modeling tool which allows creation and editing of BPMN ( Business Process Modeling Notation ) diagrams. 
 
-    git clone git://git.eclipse.org/gitroot/bpmn2-modeler/org.eclipse.bpmn2-modeler.git
+    git clone ssh://rsoika@git.eclipse.org:29418/bpmn2-modeler/org.eclipse.bpmn2-modeler.git
 
 This project is released in version 1.5.2
 
@@ -43,7 +43,8 @@ The Eclipse BPEL Designer is not realy related to BPMN but still part of the pro
 
 The [Eclipse BPEL Designer](https://projects.eclipse.org/projects/soa.bpel) project adds support for the WS-BPEL 2.0 processes. WS-BPEL (Web Services Business Process Execution Language), or BPEL, is a vendor-neutral specification being developed by OASIS to specify business processes as a set of interactions between web services.
 
-    git clone git://git.eclipse.org/gitroot/bpel/org.eclipse.bpel.git
+    git clone ssh://rsoika@git.eclipse.org:29418/bpel/org.eclipse.bpel.git
+
 
 This is currently released in version 1.1.2.Final-v20180621-1835. In your master branch we have 1.1.3 (which some minor changes from your side). So we should release this version
 
