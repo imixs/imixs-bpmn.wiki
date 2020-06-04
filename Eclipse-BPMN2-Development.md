@@ -43,6 +43,8 @@ The Eclipse BPEL Designer is not realy related to BPMN but still part of the pro
 
 The [Eclipse BPEL Designer](https://projects.eclipse.org/projects/soa.bpel) project adds support for the WS-BPEL 2.0 processes. WS-BPEL (Web Services Business Process Execution Language), or BPEL, is a vendor-neutral specification being developed by OASIS to specify business processes as a set of interactions between web services.
 
+https://git.eclipse.org/c/bpel/org.eclipse.bpel.git/
+
     git clone ssh://rsoika@git.eclipse.org:29418/bpel/org.eclipse.bpel.git
 
 
