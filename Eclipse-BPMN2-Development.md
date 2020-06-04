@@ -347,4 +347,12 @@ If everything works, a nightly build process will be issued build a new Eclipse 
 You should test if the Eclipse ID with your BPMN2 Plugin is fine.
 
 
+# The IP Log
+
+An IP Log is a record of intellectual property for an entire project. The purpose of the IP Log review is to confirm that the project team understands the Eclipse IP Policy and is implementing the supporting processes. An IP Log is not intended to reflect the intellectual property included with any particular release.
+Find details [here](https://www.eclipse.org/projects/handbook/#ip-iplog).
+
+A new IP Log can be generated be the PMI tools. See [here](https://www.eclipse.org/projects/handbook/#pmi-commands-iplog).
+
+The BPMN2 IP Log can be seen here: https://dev.eclipse.org/ipzilla/attachment.cgi?id=16254&action=edit
 
