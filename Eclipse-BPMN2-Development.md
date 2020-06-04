@@ -354,5 +354,9 @@ Find details [here](https://www.eclipse.org/projects/handbook/#ip-iplog).
 
 A new IP Log can be generated be the PMI tools. See [here](https://www.eclipse.org/projects/handbook/#pmi-commands-iplog).
 
-The BPMN2 IP Log can be seen here: https://dev.eclipse.org/ipzilla/attachment.cgi?id=16254&action=edit
+Find additional refs here:
 
+ - https://dev.eclipse.org/ipzilla/attachment.cgi?id=16254&action=edit
+ - https://dev.eclipse.org/ipzilla/show_bug.cgi?id=15188 - CQ for BPMN2 Modeler (Contribution Questionaire)
+ - https://dev.eclipse.org/ipzilla/show_bug.cgi?id=15190 - CQ for BPMN2 MDT
+ - https://dev.eclipse.org/ipzilla/show_bug.cgi?id=15189 - CQ for BPEL
