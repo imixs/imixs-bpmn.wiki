@@ -22,6 +22,7 @@ The [Eclipse BPMN 2.0 Modeler](https://projects.eclipse.org/projects/soa.bpmn2-m
 
 This project is released in version 1.5.2
 
+CI/Jenkins - https://ci.eclipse.org/bpmn2/
  
 ## The Eclipse BPMN2 Web Site
 
@@ -45,6 +46,8 @@ The [Eclipse BPEL Designer](https://projects.eclipse.org/projects/soa.bpel) proj
     git clone git://git.eclipse.org/gitroot/bpel/org.eclipse.bpel.git
 
 This is currently released in version 1.1.2.Final-v20180621-1835. In your master branch we have 1.1.3 (which some minor changes from your side). So we should release this version
+
+CI/Jenkins - https://ci.eclipse.org/bpel
 
 
 # How to Commit
@@ -123,8 +126,12 @@ https://ci.eclipse.org/bpmn2/job/bpmn2-modeler.nightly/
 
 The Jenkins Server uses a special userID to write the build results named 'bpmn2'. This user needs sufficient write access.
 
+
+
  
 ## Publish a Nigthly Build
+
+To learn how a jenkins build is setup see [here](https://wiki.eclipse.org/Jenkins#How_do_I_deploy_artifacts_to_download.eclipse.org.3F)
 
 When the nightly build job completes go ahead and run the publish job via jenkins:
 
