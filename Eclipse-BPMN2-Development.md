@@ -136,6 +136,12 @@ The Jenkins Server uses a special userID to write the build results named 'bpmn2
 
 To learn how a jenkins build is setup see [here](https://wiki.eclipse.org/Jenkins#How_do_I_deploy_artifacts_to_download.eclipse.org.3F)
 
+**Note:** in the Jenkins build configuration there is a maven build command like:
+
+`cleaninstall-Pplatform-2020-09,sign`
+
+You need to update the platform release there if you switch the platform release!
+
 When the nightly build job completes go ahead and run the publish job via jenkins:
 
 https://ci.eclipse.org/bpmn2/job/bpmn2-modeler-publish/
