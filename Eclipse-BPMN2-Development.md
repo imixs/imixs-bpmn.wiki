@@ -1,5 +1,12 @@
 In this section you find information how to commit to the [Eclipse BPMN2](https://www.eclipse.org/bpmn2-modeler/) project and how the build and release process is organized. For general information about the concepts of the Eclipse BPMN2 plugin extension mechanism see the [BPMN2-Modeler/DeveloperTutorials](https://wiki.eclipse.org/BPMN2-Modeler/DeveloperTutorials). The [Eclipse Foundation Handbook](https://www.eclipse.org/projects/handbook/) is also a useful source for information.
 
+# Mailing Lists
+
+Concerning any questions use the following mailing lists:
+
+ - cross-project-issues-dev@eclipse.org  - for general questions about build and SimRel
+
+
 # Source Code
 
 The source code of the Eclipse BPMN2 plugin is organized in several projects:
@@ -14,6 +21,11 @@ provides the metamodel implementation based on the forthcoming Business Process 
 
 This project is release in version 1.5.0.Final-v20180515-1526
 
+### CI/Jenkins Jobs
+
+ - Nightly Build - [https://ci.eclipse.org/bpmn2/job/bpmn2-mdt/](https://ci.eclipse.org/bpmn2/job/bpmn2-mdt/)
+ - Publish - [https://ci.eclipse.org/bpmn2/job/bpmn2-mdt-publish/](https://ci.eclipse.org/bpmn2/job/bpmn2-mdt-publish/)
+
 ## Eclipse BPMN2 Modeler Project
 
 The [Eclipse BPMN 2.0 Modeler](https://projects.eclipse.org/projects/soa.bpmn2-modeler) project provides the graphical modeling tool which allows creation and editing of BPMN ( Business Process Modeling Notation ) diagrams. 
@@ -22,7 +34,10 @@ The [Eclipse BPMN 2.0 Modeler](https://projects.eclipse.org/projects/soa.bpmn2-m
 
 This project is released in version 1.5.2
 
-CI/Jenkins - https://ci.eclipse.org/bpmn2/
+### CI/Jenkins Jobs
+
+ - Nightly Build - [https://ci.eclipse.org/bpmn2/job/bpmn2-modeler.nightly/](https://ci.eclipse.org/bpmn2/job/bpmn2-modeler.nightly/)
+ - Publish - [https://ci.eclipse.org/bpmn2/job/bpmn2-modeler-publish/](https://ci.eclipse.org/bpmn2/job/bpmn2-modeler-publish/)
  
 ## The Eclipse BPMN2 Web Site
 
@@ -50,7 +65,10 @@ https://git.eclipse.org/c/bpel/org.eclipse.bpel.git/
 
 This is currently released in version 1.1.2.Final-v20180621-1835. In your master branch we have 1.1.3 (which some minor changes from your side). So we should release this version
 
-CI/Jenkins - https://ci.eclipse.org/bpel
+CI/Jenkins Jobs
+
+ - Nightly Build - [https://ci.eclipse.org/bpel/job/bpel.nightly/](https://ci.eclipse.org/bpel/job/bpel.nightly/)
+ - Publish - [https://ci.eclipse.org/bpel/job/bpel-publish/](https://ci.eclipse.org/bpel/job/bpel-publish/)
 
 
 # How to Commit
