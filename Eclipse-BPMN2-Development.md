@@ -374,6 +374,8 @@ Your commit should be verified +1 by a CI Jenkins job automatically.
 
 The last step is to +2 but which should be done by a simrel committer.
 
+You can monitor the jenkins job for the Simrel: [https://ci.eclipse.org/simrel/job/simrel.runaggregator.VALIDATE.gerrit/](https://ci.eclipse.org/simrel/job/simrel.runaggregator.VALIDATE.gerrit/)
+
 ## Verify the new Dropin Build
 
 If everything works, a nightly build process will be issued build a new Eclipse ID. You can download the new build from here: https://download.eclipse.org/eclipse/downloads/index.html
