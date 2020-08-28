@@ -356,6 +356,8 @@ If the build and validation was successful you will see the following log messag
 
 Now if everything went fine, you can commit your simrel changes via Gerrit. 
 
+You will find the release plans for simrel here: https://wiki.eclipse.org/Category:SimRel-2020-09
+
 First, read the section about [Contributing to the Simrel Aggregation Build](
 https://wiki.eclipse.org/Simrel/Contributing_to_Simrel_Aggregation_Build#Updating_contributions)
 
