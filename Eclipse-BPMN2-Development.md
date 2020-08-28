@@ -256,6 +256,9 @@ you can find infos here
 # The Simultaneous Release
 
 The official build process  is called Simultaneous Release. 
+
+You will find the release plans for simrel here: https://wiki.eclipse.org/Category:SimRel-2020-09
+
 The Goal is to test if a new Version of a Plugin works within a Simultaneous Release. For that you can checkout the simrel build project, update your product file and test if an aggregated Build is successful or not. Than you can commit your Changes in the simrel-build project.
 
     git clone git.eclipse.org:29418/simrel/org.eclipse.simrel.build
@@ -355,8 +358,6 @@ If the build and validation was successful you will see the following log messag
 ## Commit your simrel changes
 
 Now if everything went fine, you can commit your simrel changes via Gerrit. 
-
-You will find the release plans for simrel here: https://wiki.eclipse.org/Category:SimRel-2020-09
 
 First, read the section about [Contributing to the Simrel Aggregation Build](
 https://wiki.eclipse.org/Simrel/Contributing_to_Simrel_Aggregation_Build#Updating_contributions)
