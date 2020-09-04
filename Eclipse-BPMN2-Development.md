@@ -30,6 +30,8 @@ This project is release in version 1.5.0.Final-v20180515-1526
 
 The [Eclipse BPMN 2.0 Modeler](https://projects.eclipse.org/projects/soa.bpmn2-modeler) project provides the graphical modeling tool which allows creation and editing of BPMN ( Business Process Modeling Notation ) diagrams. 
 
+Source code: [https://git.eclipse.org/c/bpmn2-modeler/org.eclipse.bpmn2-modeler.git/](https://git.eclipse.org/c/bpmn2-modeler/org.eclipse.bpmn2-modeler.git/)
+
     git clone ssh://rsoika@git.eclipse.org:29418/bpmn2-modeler/org.eclipse.bpmn2-modeler.git
 
 This project is released in version 1.5.2
@@ -43,7 +45,7 @@ This project is released in version 1.5.2
 
 The project web site is also hosted on git. 
 
-https://git.eclipse.org/c/www.eclipse.org/bpmn2-modeler.git/
+Source Code : [https://git.eclipse.org/c/www.eclipse.org/bpmn2-modeler.git/](https://git.eclipse.org/c/bpmn2/org.eclipse.bpmn2.git/)
 
     git clone ssh://rsoika@git.eclipse.org:29418/www.eclipse.org/bpmn2-modeler
 
