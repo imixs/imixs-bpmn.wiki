@@ -17,6 +17,8 @@ The source code of the Eclipse BPMN2 plugin is organized in several projects:
 The project [Eclipse Business Process Model and Notation](https://projects.eclipse.org/projects/modeling.mdt.bpmn2)
 provides the metamodel implementation based on the forthcoming Business Process Model and Notation (BPMN) 2.0 OMG specification.
 
+Source Code: [https://git.eclipse.org/c/bpmn2/org.eclipse.bpmn2.git/](https://git.eclipse.org/c/bpmn2/org.eclipse.bpmn2.git/)
+
     git clone ssh://rsoika@git.eclipse.org:29418/bpmn2/org.eclipse.bpmn2.git
 
 This project is release in version 1.5.0.Final-v20180515-1526
@@ -45,7 +47,7 @@ This project is released in version 1.5.2
 
 The project web site is also hosted on git. 
 
-Source Code : [https://git.eclipse.org/c/www.eclipse.org/bpmn2-modeler.git/](https://git.eclipse.org/c/bpmn2/org.eclipse.bpmn2.git/)
+https://git.eclipse.org/c/www.eclipse.org/bpmn2-modeler.git/
 
     git clone ssh://rsoika@git.eclipse.org:29418/www.eclipse.org/bpmn2-modeler
 
