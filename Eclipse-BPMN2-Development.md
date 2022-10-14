@@ -45,11 +45,11 @@ This project is released in version 1.5.2
  
 ## The Eclipse BPMN2 Web Site
 
-The project web site is also hosted on git. 
+The project web site is hosted on gitlab. 
 
-https://git.eclipse.org/c/www.eclipse.org/bpmn2-modeler.git/
+https://gitlab.eclipse.org/eclipse/bpmn2-modeler/bpmn2-modeler-website
 
-    git clone ssh://rsoika@git.eclipse.org:29418/www.eclipse.org/bpmn2-modeler
+The new publishing tool will automatically pull from https://gitlab.eclipse.org/eclipse/bpmn2-modeler/bpmn2-modeler-website and publish to [www.eclipse.org/bpmn2-modeler](http://www.eclipse.org/bpmn2-modeler) .
 
 Further information about the website management can be found [here](https://www.eclipse.org/projects/handbook/#resources-website)
 
